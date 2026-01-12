@@ -38,6 +38,7 @@ self-learning-chatbot/
 ├── index.html                # Chat interface
 ├── style.css                 # Styling
 ├── script.js                 # Frontend logic
+```
 ---
 
 ## ⚙️ Installation & Setup
