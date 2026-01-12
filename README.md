@@ -38,6 +38,8 @@ self-learning-chatbot/
 ├── index.html                # Chat interface
 ├── style.css                 # Styling
 ├── script.js                 # Frontend logic
+---
+
 ## ⚙️ Installation & Setup
 
 Follow these steps to get the bot running on your local machine.
